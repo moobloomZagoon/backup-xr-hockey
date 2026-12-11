@@ -3971,7 +3971,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
   GlobalObjectIdHash: 2866576792
   InScenePlacedSourceGlobalObjectIdHash: 3413139048
-  m_InScenePlacedDisabledByDefault: 0
+  m_InScenePlacedDisabledByDefault: 1
   DeferredDespawnTick: 0
   Ownership: 1
   AlwaysReplicateAsRoot: 0
@@ -4047,8 +4047,8 @@ MonoBehaviour:
   _candidateTiebreaker: {fileID: 0}
   _maxIterationsPerFrame: 3
   _data: {fileID: 0}
-  _selector: {fileID: 0}
-  _rigidbody: {fileID: 0}
+  _selector: {fileID: 5572236528520317028}
+  _rigidbody: {fileID: 8873705940292582777}
   _grabTarget: {fileID: 0}
 --- !u!114 &4303088756018514758
 MonoBehaviour:
@@ -4067,7 +4067,7 @@ MonoBehaviour:
   _candidateTiebreaker: {fileID: 0}
   _maxIterationsPerFrame: 3
   _data: {fileID: 0}
-  _selector: {fileID: 0}
+  _selector: {fileID: 5572236528520317028}
   _grabTarget: {fileID: 0}
   _distantCandidateComputer:
     _detectionFrustums:
@@ -11201,6 +11201,17 @@ PrefabInstance:
       insertIndex: 1
       addedObject: {fileID: 2485941003844899326}
   m_SourcePrefab: {fileID: 100100000, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+--- !u!114 &5572236528520317028 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 25552061996776186, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 5552455579989996190}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2303af7d4c7114681742031c4a0ac6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &8073243581515000895 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4397664628265918113, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
@@ -11229,3 +11240,8 @@ MonoBehaviour:
   installationRoutineCheckpoint:
     _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
     _installationVariants: []
+--- !u!54 &8873705940292582777 stripped
+Rigidbody:
+  m_CorrespondingSourceObject: {fileID: 3903482225804038119, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 5552455579989996190}
+  m_PrefabAsset: {fileID: 0}
