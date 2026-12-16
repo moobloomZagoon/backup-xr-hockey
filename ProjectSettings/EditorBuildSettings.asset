@@ -6,12 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Recovery/the scene.unity
+    guid: 6e37e3ac4d571974f9997a84fd6f821f
+  - enabled: 0
     path: Assets/Scenes/Main Scene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
-    path: Assets/_Recovery/0.unity
-    guid: 6e37e3ac4d571974f9997a84fd6f821f
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Recovery/0 (1).unity
     guid: 20b8f4c8fbb9be04b8efc99c41aa6f96
   m_configObjects:
